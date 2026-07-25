@@ -398,3 +398,10 @@ MIT
     <img src="https://img.shields.io/badge/lablab.ai-AMD%20Hackathon%20ACT%20II-blueviolet?style=flat-square" alt="lablab.ai">
   </a>
 </p>
+
+---
+
+<p align="center">
+  <sub>built by <a href="https://github.com/indrad3v4">indradev_</a> · 
+  <a href="https://buymeacoffee.com/indradev_">☕ support</a></sub>
+</p>
