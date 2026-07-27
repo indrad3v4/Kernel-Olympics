@@ -376,12 +376,11 @@ make test-verbose      # with progress
 | Role | Member | Focus |
 |:-----|:-------|:------|
 | 🚀 Lead | indradev_ | Architecture, pipeline orchestrator |
-| ⚙️ Infra | cation | CI/CD, AMD cloud, Jupyter integration |
-| 🔬 Kernel | Bromine185 | CUDA kernel analysis, warp primitives |
-| 📝 Docs | _dD | Documentation, demo recording |
-| 🔧 Infra | icodemun44 | Tooling, automation |
+| 🔬 Kernel & Docs | Bromine185 | CUDA kernel analysis, warp primitives, documentation, demo recording |
+| 🔧 Infra & Verification | icodemun44 | CI/CD, AMD cloud, Jupyter integration, verifier core, semantic repair engine, static analysis, tooling |
 | 🧪 CI | meteorite67 | GitHub Actions, test suite |
-| 🏭 AMD | Aahil-Riyaz (Satoru) | AMD MI300X testing, ROCm debugging |
+| ✅ Verification | paparehan | Structural/lexical validation gates, safe writer, typed diagnostics |
+| 🏭 AMD | Aahil-Riyaz (Satoru) | AMD MI300X testing, ROCm debugging, CI/CD |
 
 ---
 
